@@ -2,6 +2,7 @@
 import { getRelativeLocaleUrl } from "astro:i18n";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ExtLink from "../../components/ExtLink.astro";
+import kyudaiPdf from "../../assets/pdfs/kyudai.pdf";
 ---
 
 <BaseLayout title="研究 - Keita Tsuji">
@@ -23,6 +24,15 @@ import ExtLink from "../../components/ExtLink.astro";
       >
     </li>
   </ul>
+  <h2>発表</h2>
+  <h3>
+    <ExtLink href="https://sites.google.com/view/kyushu-het/seminar"
+      >九州大学素粒子論研究室セミナー</ExtLink
+    >, Fukuoka, June 2026, What happens to wavepackets of fermions when
+    scattered by the Maldacena-Ludwig wall? [<ExtLink href={kyudaiPdf}
+      >pdf</ExtLink
+    >]
+  </h3>
   <h2>解説記事</h2>
   <h3>
     [<ExtLink

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ExtLink from "../components/ExtLink.astro";
+import kyudaiPdf from "../assets/pdfs/kyudai.pdf";
 ---
 
 <BaseLayout title="Works - Keita Tsuji">
@@ -21,6 +22,15 @@ import ExtLink from "../components/ExtLink.astro";
       >
     </li>
   </ul>
+  <h2>Presentations</h2>
+  <h3>
+    <ExtLink href="https://sites.google.com/view/kyushu-het/seminar"
+      >Seminar at Kyushu University</ExtLink
+    >, Fukuoka, June 2026, What happens to wavepackets of fermions when
+    scattered by the Maldacena-Ludwig wall? [<ExtLink href={kyudaiPdf}
+      >pdf</ExtLink
+    >]
+  </h3>
   <h2>Others</h2>
   <h3>
     [<ExtLink
